@@ -2,7 +2,7 @@ package task33;
 
 import java.util.List;
 
-public class GenericInsertionSort<T extends Comparable<T>> implements Sorting<T> {
+public class GenericInsertionSort<T extends Comparable<? super T>> implements Sorting<T> {
     @Override
     public void sort(List<T> nums) {
         if (nums == null || nums.size() <= 1) {
